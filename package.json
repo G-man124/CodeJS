@@ -7,7 +7,13 @@
   "files": [
     "main.js",
     "readme.md",
-    "CodeJS.jpeg"
+    "CodeJS.jpeg",
+    "main.d.ts",
+    "LICENSE",
+    ".gitignore",
+    "main.test.html",
+    "codeJS.jpeg",
+    "pakage.json"
   ],
   "scripts": {
     "test": "node --test"
