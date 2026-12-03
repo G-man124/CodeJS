@@ -1,5 +1,6 @@
 
-<h1>CodeJS</h1> <image src="codeJS.jpeg" width="200" height="200">
+## CodeJS 
+<image src="codeJS.jpeg" width="200" height="200">
 
 CodeJS is a lightweight JavaScript library that provides a wide range of functions for string manipulation, array operations, object utilities, DOM interactions, math calculations, and more.
 
