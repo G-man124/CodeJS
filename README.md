@@ -1,6 +1,6 @@
+# CodeJS
 
-## CodeJS 
-<image src="codeJS.jpeg" width="200" height="200">
+<img src="codeJS.jpeg" alt="CodeJS Logo" width="200" height="200">
 
 CodeJS is a lightweight JavaScript library that provides a wide range of functions for string manipulation, array operations, object utilities, DOM interactions, math calculations, and more.
 
@@ -13,7 +13,7 @@ CodeJS is a lightweight JavaScript library that provides a wide range of functio
 - **Math Utilities**: Random numbers, factorial, GCD, prime checks, and more.
 - **Date Utilities**: Format dates, calculate time differences, and manipulate dates.
 - **Function Utilities**: Debounce, throttle, memoize, and more.
-- **Browser Storage**: Simplified localStorage handling.
+- **Browser Storage**: Simplified `localStorage` handling.
 
 ## Installation
 
@@ -68,7 +68,7 @@ CodeJS.omit(obj, ['b']); // { a: 1, c: 3 }
 ### DOM Utilities
 
 ```javascript
-const el = CodeJS.$('#myElement');
+const el = CodeJS.\$('#myElement');
 CodeJS.addClass(el, 'active');
 CodeJS.on(el, 'click', () => console.log('Clicked!'));
 ```
@@ -84,8 +84,7 @@ CodeJS.clamp(15, 0, 10); // 10
 ### Date Utilities
 
 ```javascript
-CodeJS.formatDate(new Date(), { year: 'numeric', month: 'long', day: 'numeric' });
-// "October 10, 2026"
+CodeJS.formatDate(new Date(), { year: 'numeric', month: 'long', day: 'numeric' }); // "October 10, 2026"
 CodeJS.timeAgo('2026-10-01');
 ```
 
