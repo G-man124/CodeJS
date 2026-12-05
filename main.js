@@ -124,17 +124,19 @@ CodeJS.decode = (str) => {
     const cleaned = str.replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
     return cleaned === CodeJS.reverseString(cleaned);
   };
-
-  CodeJS.slugify = function (str) {
-    if (typeof str !== "string") return "";
-    return str
-      .normalize("NFKD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .trim()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "");
+ 
+ CodeJS.slugify = function (str) {
+   if (typeof str !== "string") return "";
+   return str
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+/, "")
+    .replace(/-+$/, "");
   };
+
 
   CodeJS.escapeHTML = function (str) {
     return String(str).replace(/[&<>"']/g, (char) => {
