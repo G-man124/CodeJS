@@ -125,18 +125,22 @@ CodeJS.decode = (str) => {
     return cleaned === CodeJS.reverseString(cleaned);
   };
  
- CodeJS.slugify = function (str) {
-   if (typeof str !== "string") return "";
-   return str
+CodeJS.slugify = function (str) {
+  if (typeof str !== "string") return "";
+  const slug = str
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+/, "")
-    .replace(/-+$/, "");
-  };
+    .replace(/[^a-z0-9]+/g, "-");
 
+  let start = 0;
+  let end = slug.length;
+  while (start < end && slug[start] === "-") start++;
+  while (end > start && slug[end - 1] === "-") end--;
+
+  return slug.slice(start, end);
+};
 
   CodeJS.escapeHTML = function (str) {
     return String(str).replace(/[&<>"']/g, (char) => {
