@@ -102,7 +102,3 @@ CodeJS.storage.set('key', { value: 123 });
 const data = CodeJS.storage.get('key'); // { value: 123 }
 CodeJS.storage.remove('key');
 ```
-
-## License
-
-This project is licensed under the MIT License.
